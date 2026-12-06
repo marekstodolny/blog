@@ -1,0 +1,30 @@
+#  The contact options shown on the sidebar.
+
+- type: github
+  icon: "fab fa-github"
+
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true # open link in current tab
+
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true
+
+# Uncomment and fill the url to show more contacts:
+#
+# - type: linkedin
+#   icon: 'fab fa-linkedin'
+#   url: '' # e.g. https://www.linkedin.com/in/your-handle
+#
+# - type: mastodon
+#   icon: 'fab fa-mastodon'
+#   url: ''
+#
+# - type: bandcamp
+#   icon: 'fab fa-bandcamp'
+#   url: ''
+#
+# - type: soundcloud
+#   icon: 'fab fa-soundcloud'
+#   url: ''

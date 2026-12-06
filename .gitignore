@@ -1,0 +1,31 @@
+# Bundler cache
+.bundle
+vendor
+Gemfile.lock
+
+# Jekyll cache
+.jekyll-cache
+.jekyll-metadata
+_site
+.sass-cache
+
+# RubyGems
+*.gem
+
+# NPM dependencies
+node_modules
+package-lock.json
+
+# Chirpy build output
+assets/js/dist
+_sass/vendors
+
+# Hidden system files
+*~
+.DS_Store
+Thumbs.db
+
+# Local-only, never pushed
+README.local.md
+/drafts/
+/.claude/
